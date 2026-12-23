@@ -1,0 +1,18 @@
+The Autonomous Floor-Cleaning Robot is a robotics-based project designed to automate floor-cleaning operations with minimal human intervention.
+The system uses a microcontroller to control the robot's movement, motor drivers to operate the wheels, and sensors such as ultrasonic and infrared sensors to detect obstacles and navigate its surroundings. 
+The robot is designed to move autonomously across floor surfaces while performing cleaning operations using an integrated vacuum or sweeping mechanism.
+The system can be programmed to follow a predefined cleaning path, detect obstacles, avoid collisions, and cover designated floor areas efficiently.
+Additional features, such as a water tank and mopping mechanism, can be incorporated to support wet cleaning. 
+The robot can also be equipped with a rechargeable battery system and an automatic docking mechanism for recharging when the battery level becomes low.
+
+Key Features:
+- Autonomous movement and navigation.
+- Obstacle detection and collision avoidance.
+- Motor control using a microcontroller and motor driver.
+- Integrated vacuum or sweeping mechanism.
+- Optional wet-mopping functionality.
+- Rechargeable battery system.
+- Automatic return-to-charging station.
+- Efficient floor coverage with minimal human intervention.
+Expected Outcome:
+A functional autonomous floor-cleaning robot prototype capable of navigating indoor environments, avoiding obstacles, and cleaning floor surfaces with minimal manual assistance.
