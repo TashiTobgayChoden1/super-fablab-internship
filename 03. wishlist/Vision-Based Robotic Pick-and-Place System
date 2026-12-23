@@ -1,0 +1,13 @@
+The Vision-Based Robotic Pick-and-Place System is an intelligent automation project that combines computer vision and robotic manipulation to automate object identification and handling.
+A camera captures images of objects placed within a designated working area, while image-processing techniques using Python and OpenCV identify their colour, shape, or position.
+The processed information is transmitted to a robotic arm controlled by an Arduino or ESP32, which performs the required picking and placement operations.
+The system demonstrates the integration of machine vision, robotics, embedded systems, and automated material handling.
+
+Key Features:
+- Camera-based object detection.
+- Colour and shape recognition.
+- Object position identification.
+- Robotic arm movement control.
+- Automated gripping and placement.
+- Computer vision integration using OpenCV.
+Expected Outcome: A functional robotic pick-and-place prototype capable of identifying objects through a camera and automatically sorting or positioning them using a robotic arm.
