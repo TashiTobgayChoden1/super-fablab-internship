@@ -1,0 +1,13 @@
+The PID-Based Temperature Control System is a process control project designed to maintain a desired temperature within a controlled environment.
+The system uses a temperature sensor such as an RTD, thermistor, or thermocouple to measure the actual temperature and continuously compares it with a predefined setpoint.
+A PID controller processes the error and adjusts the power supplied to a heating element to maintain the required temperature.
+The system demonstrates the practical application of feedback control, temperature instrumentation, and control system tuning.
+
+Key Features:
+- Real-time temperature measurement.
+- Adjustable temperature setpoint.
+- PID-based feedback control.
+- Automatic heating regulation.
+- Temperature display and monitoring.
+- Comparison of ON/OFF and PID control responses.
+Expected Outcome: A working temperature control prototype capable of maintaining a stable temperature through closed-loop feedback control.
