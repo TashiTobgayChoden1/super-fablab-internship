@@ -1,0 +1,13 @@
+The Automated Conveyor Belt Sorting System is an industrial automation project designed to identify and separate objects based on predefined characteristics such as colour, size, or material. 
+Objects move along a conveyor belt and are detected using sensors such as infrared, colour, or inductive proximity sensors.
+A microcontroller or PLC processes the sensor signals and activates servo motors, pneumatic cylinders, or mechanical diverters to direct objects into designated sorting compartments. 
+The system demonstrates automated material handling and sequential control in industrial production environments.
+
+Key Features:
+- Automated conveyor belt movement.
+- Object detection using sensors.
+- Colour, size, or material identification.
+- Automatic sorting using actuators.
+- Object counting and monitoring.
+- PLC or microcontroller-based control.
+Expected Outcome: A functional automated sorting prototype capable of identifying and separating objects with minimal human intervention.
