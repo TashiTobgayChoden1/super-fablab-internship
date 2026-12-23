@@ -1,0 +1,18 @@
+ Project Description
+The Smart Air Quality Monitoring System is an IoT-based project designed to monitor and measure the concentration of particulate matter in the surrounding environment.
+The system uses an HM3301 laser particle sensor to detect and measure PM1.0, PM2.5, and PM10 concentrations in real time.
+An Arduino Uno is used as the main microcontroller to collect and process sensor data through I2C communication.
+The collected data is displayed on a monitoring dashboard, allowing users to observe changes in air quality and identify potential pollution levels. 
+The system can be further enhanced using an ESP32 or ESP32-S3 Xiao for wireless data transmission, enabling remote monitoring through a smartphone or laptop.
+The main objective of this project is to develop a low-cost, portable, and real-time air quality monitoring solution that helps users understand environmental air pollution and promotes awareness of its potential health impacts.
+Key Features:
+- Real-time monitoring of PM1.0, PM2.5, and PM10.
+- HM3301 laser particle sensor for particulate matter detection.
+- Arduino Uno for sensor interfacing and data processing.
+- I2C communication between the sensor and microcontroller.
+- Dashboard for displaying air quality measurements.
+- Potential wireless monitoring through Wi-Fi.
+- Portable design for indoor and outdoor air quality monitoring.
+
+Expected Outcome: 
+A functional air quality monitoring prototype capable of measuring particulate matter concentrations and displaying real-time readings through a digital dashboard, with the possibility of remote monitoring and future IoT integration.
