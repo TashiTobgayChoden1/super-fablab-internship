@@ -15,12 +15,12 @@
 #include <PubSubClient.h>
 
 // ======================= SETTINGS (change these) =======================
-const char* WIFI_SSID     = "Fablab";        // 2.4 GHz network only
-const char* WIFI_PASSWORD = "#JNWsf!@2025";
+const char* WIFI_SSID     = "wifi name";        // 2.4 GHz network only
+const char* WIFI_PASSWORD = "wifi password";
 
 const char* TB_HOST  = "mqtt.thingsboard.cloud";     // EU: mqtt.eu.thingsboard.cloud
 const int   TB_PORT  = 1883;                         // plain MQTT
-const char* TB_TOKEN = "ncib695vv1h2x901nybb";
+const char* TB_TOKEN = "access token";
 
 const unsigned long SEND_INTERVAL_MS = 10000;        // send every 10 seconds
 const bool USE_DUMMY_DATA = false;                   // true = random test values
