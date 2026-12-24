@@ -19,3 +19,6 @@ Documentation, project logs, research notes, and equipment/material wishlists fo
 1. Create a dated folder or Markdown log inside the relevant top-level directory.
 2. Include photos, BOMs, settings (laser/CNC/3D print parameters), and lessons learned.
 3. Update this `README.md` when major milestones or new project tracks are added.
+
+## project dashboard links
+https://aqs.bhutansfl.com/
